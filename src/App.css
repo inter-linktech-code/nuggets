@@ -1,0 +1,86 @@
+
+/* =========================================================
+   TERRALINK SOURCING & TRADE LTD
+   APPLICATION FOUNDATION
+   EDGE-TO-EDGE EXPERIENCE
+========================================================= */
+
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700;800&display=swap");
+
+/* APPLICATION ROOT */
+
+.app-shell {
+  position: relative;
+
+  display: block;
+
+  width: 100%;
+  min-width: 320px;
+  min-height: 100vh;
+
+  margin: 0;
+  padding: 0;
+
+  overflow: clip;
+
+  background: #101512;
+}
+
+/* MAIN CONTENT */
+
+.app-main {
+  position: relative;
+
+  display: block;
+
+  width: 100%;
+  min-width: 0;
+  min-height: 60vh;
+
+  margin: 0;
+  padding: 0;
+
+  overflow: visible;
+}
+
+/* FULL-WIDTH SECTION FOUNDATION */
+
+.app-main > section {
+  position: relative;
+  width: 100%;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+/* MEDIA FOUNDATION */
+
+.app-main img,
+.app-main video {
+  max-width: 100%;
+}
+
+/* GLOBAL INTERACTION */
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* SELECTION */
+
+::selection {
+  color: #101512;
+  background: #b99a54;
+}
+
+/* RESPONSIVE FOUNDATION */
+
+@media (max-width: 768px) {
+  .app-shell {
+    overflow: clip;
+  }
+
+  .app-main {
+    width: 100%;
+  }
+}

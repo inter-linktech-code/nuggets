@@ -1,0 +1,1645 @@
+
+/* =========================================================
+   TERRALINK SOURCING & TRADE LTD
+   GOLD DIVISION — PREMIUM INTERNATIONAL PRESENTATION
+========================================================= */
+
+.tl-gold-page {
+  --gold-dark: #101512;
+  --gold-deep: #0b100d;
+  --gold-green: #183d30;
+  --gold-green-light: #285441;
+  --gold-accent: #b99a54;
+  --gold-accent-light: #d8bd7c;
+  --gold-cream: #f4f0e7;
+  --gold-paper: #ebe6da;
+  --gold-muted: #777d75;
+  --gold-border: rgba(16, 21, 18, 0.13);
+
+  width: 100%;
+  overflow: hidden;
+  background: var(--gold-cream);
+  color: var(--gold-dark);
+  font-family: "Manrope", sans-serif;
+}
+
+.tl-gold-page *,
+.tl-gold-page *::before,
+.tl-gold-page *::after {
+  box-sizing: border-box;
+}
+
+.tl-gold-page img {
+  display: block;
+  width: 100%;
+}
+
+.tl-gold-page a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* =========================================================
+   SHARED EYEBROWS AND BUTTONS
+========================================================= */
+
+.gold-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--gold-accent-light);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 2.2px;
+  line-height: 1.6;
+  text-transform: uppercase;
+}
+
+.gold-eyebrow-dark {
+  color: #8c713e;
+}
+
+.gold-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  min-height: 54px;
+  padding: 0 23px;
+  border: 1px solid var(--gold-accent);
+  background: var(--gold-accent);
+  color: var(--gold-dark);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.35px;
+  text-decoration: none;
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease,
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.gold-button:hover {
+  border-color: var(--gold-accent-light);
+  background: var(--gold-accent-light);
+  transform: translateY(-3px);
+}
+
+.gold-button svg {
+  transition: transform 0.3s ease;
+}
+
+.gold-button:hover svg {
+  transform: translate(3px, -3px);
+}
+
+.gold-button-dark {
+  border-color: var(--gold-dark);
+  background: var(--gold-dark);
+  color: var(--gold-cream);
+}
+
+.gold-button-dark:hover {
+  border-color: var(--gold-green);
+  background: var(--gold-green);
+  color: white;
+}
+
+.gold-inline-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 25px;
+  color: var(--gold-green);
+  font-size: 11px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.gold-inline-link svg {
+  color: var(--gold-accent);
+  transition: transform 0.3s ease;
+}
+
+.gold-inline-link:hover {
+  color: #8d6d31;
+}
+
+.gold-inline-link:hover svg {
+  transform: translate(3px, -3px);
+}
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.gold-hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 720px;
+  height: min(850px, 88vh);
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--gold-dark);
+  color: var(--gold-cream);
+}
+
+.gold-hero-image-wrap {
+  position: absolute;
+  inset: 0;
+  z-index: -3;
+}
+
+.gold-hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 48%;
+  opacity: 0.82;
+  transform: scale(1.015);
+  animation: goldHeroImage 18s ease-in-out infinite alternate;
+}
+
+@keyframes goldHeroImage {
+  from {
+    transform: scale(1.015);
+  }
+  to {
+    transform: scale(1.09);
+  }
+}
+
+.gold-hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(7, 13, 9, 0.96) 0%,
+      rgba(7, 13, 9, 0.84) 37%,
+      rgba(7, 13, 9, 0.42) 68%,
+      rgba(7, 13, 9, 0.16) 100%
+    ),
+    linear-gradient(
+      0deg,
+      rgba(7, 13, 9, 0.55),
+      transparent 38%
+    );
+}
+
+.gold-hero-grain {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0.12;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.3'/%3E%3C/svg%3E");
+}
+
+.gold-hero-content {
+  width: min(1250px, 100%);
+  margin: 0 auto;
+  padding: 110px 7% 105px;
+}
+
+.gold-hero-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 29px;
+  color: var(--gold-accent-light);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 2.3px;
+}
+
+.gold-eyebrow-line {
+  width: 34px;
+  height: 1px;
+  background: var(--gold-accent);
+}
+
+.gold-eyebrow-divider {
+  color: rgba(244, 240, 231, 0.45);
+}
+
+.gold-hero h1 {
+  max-width: 850px;
+  margin: 0;
+  color: var(--gold-cream);
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(66px, 8.5vw, 112px);
+  font-weight: 500;
+  letter-spacing: -3.5px;
+  line-height: 0.91;
+}
+
+.gold-hero h1 em {
+  color: var(--gold-accent-light);
+  font-weight: 400;
+}
+
+.gold-hero-description {
+  max-width: 550px;
+  margin: 30px 0 0;
+  color: rgba(244, 240, 231, 0.76);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 2;
+}
+
+.gold-hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 38px;
+}
+
+.gold-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  color: var(--gold-cream);
+  font-size: 10px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.gold-text-link svg {
+  color: var(--gold-accent-light);
+  transition: transform 0.3s ease;
+}
+
+.gold-text-link:hover {
+  color: var(--gold-accent-light);
+}
+
+.gold-text-link:hover svg {
+  transform: translateY(4px);
+}
+
+.gold-hero-bottom {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 100px;
+  color: rgba(244, 240, 231, 0.58);
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.gold-hero-bottom-dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--gold-accent);
+}
+
+.gold-hero-side {
+  position: absolute;
+  top: 50%;
+  right: 35px;
+  color: rgba(244, 240, 231, 0.6);
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 2.3px;
+  writing-mode: vertical-rl;
+  transform: translateY(-50%);
+}
+
+/* =========================================================
+   INTRODUCTION
+========================================================= */
+
+.gold-intro {
+  padding: 45px 7% 115px;
+  background: var(--gold-cream);
+}
+
+.gold-section-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--gold-border);
+  color: #85877e;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.gold-intro-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 100px;
+  max-width: 1240px;
+  margin: 90px auto 0;
+}
+
+.gold-intro-heading h2,
+.gold-categories-heading h2,
+.gold-buyer-content h2,
+.gold-process-heading h2,
+.gold-standards-content h2,
+.gold-gemstones-content h2 {
+  margin: 19px 0 0;
+  color: var(--gold-dark);
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(46px, 5.4vw, 70px);
+  font-weight: 500;
+  letter-spacing: -1.8px;
+  line-height: 0.98;
+}
+
+.gold-intro-heading h2 em,
+.gold-categories-heading h2 em,
+.gold-buyer-content h2 em,
+.gold-process-heading h2 em,
+.gold-standards-content h2 em,
+.gold-gemstones-content h2 em {
+  color: #94763e;
+  font-weight: 400;
+}
+
+.gold-intro-copy {
+  padding-top: 5px;
+}
+
+.gold-intro-lead {
+  margin: 0 0 20px;
+  color: var(--gold-dark);
+  font-family: "Cormorant Garamond", serif;
+  font-size: 27px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.gold-intro-copy > p:not(.gold-intro-lead) {
+  margin: 0 0 17px;
+  color: #70766f;
+  font-size: 12px;
+  line-height: 2.05;
+}
+
+/* =========================================================
+   GOLD CATEGORIES
+========================================================= */
+
+.gold-categories {
+  padding: 110px 7% 105px;
+  background: #eae5d9;
+}
+
+.gold-categories-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 60px;
+  max-width: 1240px;
+  margin: 0 auto 55px;
+}
+
+.gold-categories-heading h2 {
+  font-size: clamp(48px, 5vw, 66px);
+}
+
+.gold-categories-heading > p {
+  max-width: 370px;
+  margin: 0 0 5px;
+  color: #747970;
+  font-size: 12px;
+  line-height: 2;
+}
+
+.gold-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 27px;
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+.gold-card {
+  min-width: 0;
+  background: var(--gold-cream);
+  transition: transform 0.35s ease;
+}
+
+.gold-card:hover {
+  transform: translateY(-5px);
+}
+
+.gold-card-image {
+  position: relative;
+  height: 350px;
+  overflow: hidden;
+  background: #b8ad96;
+}
+
+.gold-card-image::after {
+  position: absolute;
+  content: "";
+  inset: 0;
+  background: linear-gradient(
+    0deg,
+    rgba(7, 13, 9, 0.52),
+    transparent 43%
+  );
+  pointer-events: none;
+}
+
+.gold-card-image img {
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.gold-card:hover .gold-card-image img {
+  transform: scale(1.055);
+}
+
+.gold-card-number {
+  position: absolute;
+  z-index: 1;
+  top: 20px;
+  left: 22px;
+  color: white;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 28px;
+  font-weight: 500;
+}
+
+.gold-card-category {
+  position: absolute;
+  z-index: 1;
+  top: 25px;
+  right: 22px;
+  padding: 8px 12px;
+  border: 1px solid rgba(244, 240, 231, 0.45);
+  color: white;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.gold-card-image-caption {
+  position: absolute;
+  z-index: 1;
+  bottom: 22px;
+  left: 24px;
+  color: white;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 22px;
+  font-style: italic;
+}
+
+.gold-card-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 220px;
+  padding: 27px 27px 24px;
+}
+
+.gold-card-index {
+  color: #9b7e46;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.gold-card-info h3 {
+  margin: 11px 0 10px;
+  color: var(--gold-dark);
+  font-family: "Cormorant Garamond", serif;
+  font-size: 34px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.gold-card-info p {
+  max-width: 480px;
+  margin: 0;
+  color: #777b72;
+  font-size: 11px;
+  line-height: 1.9;
+}
+
+.gold-card-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--gold-border);
+  color: var(--gold-green);
+  font-size: 10px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.gold-card-link svg {
+  color: #a98a4a;
+  transition: transform 0.3s ease;
+}
+
+.gold-card-link:hover svg {
+  transform: translate(3px, -3px);
+}
+
+.gold-category-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  max-width: 1240px;
+  margin: 35px auto 0;
+  padding-top: 20px;
+  border-top: 1px solid var(--gold-border);
+}
+
+.gold-note-mark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  border: 1px solid #b99a54;
+  border-radius: 50%;
+  color: #8d713d;
+  font-family: Georgia, serif;
+  font-size: 12px;
+  font-style: italic;
+}
+
+.gold-category-note p {
+  max-width: 850px;
+  margin: 0;
+  color: #81847b;
+  font-size: 9px;
+  line-height: 1.9;
+}
+
+/* =========================================================
+   BUYER REQUIREMENTS
+========================================================= */
+
+.gold-buyer {
+  display: grid;
+  grid-template-columns: 0.92fr 1.08fr;
+  min-height: 800px;
+  background: var(--gold-cream);
+}
+
+.gold-buyer-visual {
+  position: relative;
+  min-height: 700px;
+  overflow: hidden;
+  background: var(--gold-dark);
+}
+
+.gold-buyer-visual img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.gold-buyer-visual-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    0deg,
+    rgba(7, 13, 9, 0.83),
+    transparent 65%
+  );
+}
+
+.gold-buyer-visual-caption {
+  position: absolute;
+  right: 40px;
+  bottom: 45px;
+  left: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.gold-buyer-visual-caption span {
+  color: var(--gold-accent-light);
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.gold-buyer-visual-caption strong {
+  color: white;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 48px;
+  font-weight: 500;
+}
+
+.gold-buyer-content {
+  align-self: center;
+  max-width: 720px;
+  padding: 100px clamp(45px, 7vw, 105px);
+}
+
+.gold-buyer-content h2 {
+  font-size: clamp(46px, 5vw, 65px);
+}
+
+.gold-buyer-lead {
+  margin: 24px 0 12px;
+  color: var(--gold-dark);
+  font-family: "Cormorant Garamond", serif;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.gold-buyer-description {
+  margin: 0;
+  color: #777b73;
+  font-size: 11px;
+  line-height: 1.95;
+}
+
+.gold-requirements {
+  display: flex;
+  flex-direction: column;
+  margin: 30px 0;
+}
+
+.gold-requirement {
+  display: grid;
+  grid-template-columns: 37px 1fr;
+  gap: 14px;
+  padding: 18px 0;
+  border-top: 1px solid var(--gold-border);
+}
+
+.gold-requirement-number {
+  padding-top: 2px;
+  color: #a48850;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 22px;
+}
+
+.gold-requirement h3 {
+  margin: 0 0 6px;
+  color: var(--gold-dark);
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.gold-requirement p {
+  margin: 0;
+  color: #7b8077;
+  font-size: 10px;
+  line-height: 1.8;
+}
+
+/* =========================================================
+   PROCESS
+========================================================= */
+
+.gold-process {
+  padding: 115px 7% 85px;
+  background:
+    radial-gradient(
+      ellipse at 90% 0%,
+      rgba(185, 154, 84, 0.12),
+      transparent 42%
+    ),
+    var(--gold-dark);
+  color: var(--gold-cream);
+}
+
+.gold-process-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 70px;
+  max-width: 1240px;
+  margin: 0 auto 70px;
+}
+
+.gold-process-heading h2 {
+  color: var(--gold-cream);
+  font-size: clamp(48px, 5.2vw, 69px);
+}
+
+.gold-process-heading h2 em {
+  color: var(--gold-accent-light);
+}
+
+.gold-process-heading > p {
+  max-width: 370px;
+  margin: 0 0 7px;
+  color: rgba(244, 240, 231, 0.61);
+  font-size: 11px;
+  line-height: 2;
+}
+
+.gold-process-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  max-width: 1240px;
+  margin: 0 auto;
+  border-top: 1px solid rgba(244, 240, 231, 0.18);
+  border-bottom: 1px solid rgba(244, 240, 231, 0.18);
+}
+
+.gold-process-card {
+  position: relative;
+  min-height: 280px;
+  padding: 30px 27px 35px;
+  border-right: 1px solid rgba(244, 240, 231, 0.13);
+}
+
+.gold-process-card:first-child {
+  border-left: 1px solid rgba(244, 240, 231, 0.13);
+}
+
+.gold-process-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--gold-accent-light);
+}
+
+.gold-process-card-top span {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 27px;
+}
+
+.gold-process-card h3 {
+  margin: 48px 0 12px;
+  color: var(--gold-cream);
+  font-family: "Cormorant Garamond", serif;
+  font-size: 30px;
+  font-weight: 500;
+}
+
+.gold-process-card p {
+  max-width: 250px;
+  margin: 0;
+  color: rgba(244, 240, 231, 0.59);
+  font-size: 10px;
+  line-height: 1.95;
+}
+
+.gold-process-card-line {
+  position: absolute;
+  right: 27px;
+  bottom: 0;
+  left: 27px;
+  height: 2px;
+  background: transparent;
+  transition: background 0.3s ease;
+}
+
+.gold-process-card:hover .gold-process-card-line {
+  background: var(--gold-accent);
+}
+
+.gold-process-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  max-width: 1240px;
+  margin: 35px auto 0;
+}
+
+.gold-process-footer > span {
+  color: rgba(244, 240, 231, 0.44);
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.gold-process-footer a {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--gold-accent-light);
+  font-size: 10px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.gold-process-footer a svg {
+  transition: transform 0.3s ease;
+}
+
+.gold-process-footer a:hover svg {
+  transform: translate(3px, -3px);
+}
+
+/* =========================================================
+   RESPONSIBLE TRADE
+========================================================= */
+
+.gold-standards {
+  display: grid;
+  grid-template-columns: 1.08fr 0.92fr;
+  background: #eae5d9;
+}
+
+.gold-standards-content {
+  align-self: center;
+  max-width: 760px;
+  padding: 105px 8% 105px 13%;
+}
+
+.gold-standards-content h2 {
+  font-size: clamp(44px, 4.6vw, 63px);
+}
+
+.gold-standards-lead {
+  margin: 27px 0 14px;
+  color: var(--gold-dark);
+  font-family: "Cormorant Garamond", serif;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.gold-standards-content > p:not(.gold-standards-lead) {
+  margin: 0;
+  color: #767b72;
+  font-size: 11px;
+  line-height: 2;
+}
+
+.gold-standards-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 30px;
+  padding-top: 24px;
+  border-top: 1px solid var(--gold-border);
+}
+
+.gold-standard-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: #555e54;
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+.gold-standard-item svg {
+  flex-shrink: 0;
+  margin-top: 1px;
+  color: #9a7d45;
+}
+
+.gold-standards-caution {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  margin-top: 30px;
+  padding: 17px;
+  border-left: 2px solid var(--gold-accent);
+  background: rgba(16, 21, 18, 0.045);
+}
+
+.gold-standards-caution svg {
+  flex-shrink: 0;
+  color: #8f733f;
+}
+
+.gold-standards-caution p {
+  margin: 0;
+  color: #70766d;
+  font-size: 9px;
+  line-height: 1.9;
+}
+
+.gold-standards-visual {
+  position: relative;
+  min-height: 780px;
+  overflow: hidden;
+  background: var(--gold-dark);
+}
+
+.gold-standards-visual > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.gold-standards-visual::after {
+  position: absolute;
+  content: "";
+  inset: 0;
+  background: linear-gradient(
+    0deg,
+    rgba(7, 13, 9, 0.68),
+    transparent 60%
+  );
+}
+
+.gold-standards-visual-label {
+  position: absolute;
+  z-index: 1;
+  right: 40px;
+  bottom: 48px;
+  left: 45px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.gold-standards-visual-label span {
+  color: var(--gold-accent-light);
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.gold-standards-visual-label strong {
+  color: white;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 65px;
+  font-weight: 500;
+}
+
+.gold-standards-visual-number {
+  position: absolute;
+  z-index: 1;
+  top: 35px;
+  right: 38px;
+  color: rgba(244, 240, 231, 0.8);
+  font-family: "Cormorant Garamond", serif;
+  font-size: 32px;
+}
+
+/* =========================================================
+   PRECIOUS STONES
+========================================================= */
+
+.gold-gemstones {
+  display: grid;
+  grid-template-columns: 0.88fr 1.12fr;
+  min-height: 570px;
+  background: var(--gold-cream);
+}
+
+.gold-gemstones-image {
+  position: relative;
+  min-height: 520px;
+  overflow: hidden;
+  background: #d2c7b1;
+}
+
+.gold-gemstones-image img {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s ease;
+}
+
+.gold-gemstones:hover .gold-gemstones-image img {
+  transform: scale(1.035);
+}
+
+.gold-gemstones-content {
+  align-self: center;
+  max-width: 700px;
+  padding: 80px 10%;
+}
+
+.gold-gemstones-content h2 {
+  font-size: clamp(42px, 4.6vw, 61px);
+}
+
+.gold-gemstones-content > p {
+  max-width: 500px;
+  margin: 25px 0 0;
+  color: #73796f;
+  font-size: 11px;
+  line-height: 2;
+}
+
+.gold-gemstone-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 25px;
+}
+
+.gold-gemstone-tags span {
+  padding: 9px 13px;
+  border: 1px solid rgba(16, 21, 18, 0.17);
+  color: #666d63;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+/* =========================================================
+   FINAL CTA
+========================================================= */
+
+.gold-cta {
+  position: relative;
+  overflow: hidden;
+  padding: 105px 7%;
+  background:
+    radial-gradient(
+      ellipse at 90% 40%,
+      rgba(185, 154, 84, 0.15),
+      transparent 40%
+    ),
+    linear-gradient(120deg, #10241a, #0b100d 72%);
+  color: var(--gold-cream);
+}
+
+.gold-cta::before {
+  position: absolute;
+  content: "";
+  top: -180px;
+  right: -100px;
+  width: 520px;
+  height: 520px;
+  border: 1px solid rgba(185, 154, 84, 0.12);
+  border-radius: 50%;
+}
+
+.gold-cta::after {
+  position: absolute;
+  content: "";
+  top: -110px;
+  right: -30px;
+  width: 380px;
+  height: 380px;
+  border: 1px solid rgba(185, 154, 84, 0.1);
+  border-radius: 50%;
+}
+
+.gold-cta-inner {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+.gold-cta-left {
+  max-width: 760px;
+}
+
+.gold-cta h2 {
+  margin: 25px 0 0;
+  color: var(--gold-cream);
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(50px, 6vw, 78px);
+  font-weight: 500;
+  letter-spacing: -2px;
+  line-height: 0.97;
+}
+
+.gold-cta h2 em {
+  color: var(--gold-accent-light);
+  font-weight: 400;
+}
+
+.gold-cta-left > p {
+  max-width: 520px;
+  margin: 25px 0 30px;
+  color: rgba(244, 240, 231, 0.66);
+  font-size: 12px;
+  line-height: 2;
+}
+
+.gold-cta-mark {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 240px;
+  height: 240px;
+  border: 1px solid rgba(185, 154, 84, 0.35);
+  border-radius: 50%;
+  color: var(--gold-accent-light);
+}
+
+.gold-cta-mark svg {
+  margin-bottom: 18px;
+}
+
+.gold-cta-mark > span {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.gold-cta-mark small {
+  margin-top: 5px;
+  color: rgba(244, 240, 231, 0.58);
+  font-size: 7px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* =========================================================
+   DISCLAIMER
+========================================================= */
+
+.gold-page-disclaimer {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 24px 7%;
+  background: #080c09;
+  border-top: 1px solid rgba(244, 240, 231, 0.1);
+}
+
+.gold-page-disclaimer svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--gold-accent);
+}
+
+.gold-page-disclaimer p {
+  max-width: 1100px;
+  margin: 0;
+  color: rgba(244, 240, 231, 0.44);
+  font-size: 9px;
+  line-height: 1.9;
+}
+
+/* =========================================================
+   RESPONSIVE — TABLET
+========================================================= */
+
+@media (max-width: 1050px) {
+  .gold-hero {
+    min-height: 680px;
+  }
+
+  .gold-hero-content {
+    padding-left: 6%;
+    padding-right: 6%;
+  }
+
+  .gold-intro,
+  .gold-categories,
+  .gold-process,
+  .gold-cta {
+    padding-left: 6%;
+    padding-right: 6%;
+  }
+
+  .gold-intro-grid {
+    gap: 55px;
+  }
+
+  .gold-card-image {
+    height: 300px;
+  }
+
+  .gold-buyer-content {
+    padding: 75px 8%;
+  }
+
+  .gold-process-card {
+    padding-right: 19px;
+    padding-left: 19px;
+  }
+
+  .gold-standards-content {
+    padding: 80px 8%;
+  }
+
+  .gold-standards-visual {
+    min-height: 700px;
+  }
+
+  .gold-gemstones-content {
+    padding: 70px 8%;
+  }
+}
+
+/* =========================================================
+   RESPONSIVE — MOBILE
+========================================================= */
+
+@media (max-width: 760px) {
+  .gold-hero {
+    min-height: 680px;
+    height: 82vh;
+    max-height: 820px;
+  }
+
+  .gold-hero-image {
+    object-position: 58% center;
+  }
+
+  .gold-hero-overlay {
+    background:
+      linear-gradient(
+        90deg,
+        rgba(7, 13, 9, 0.91),
+        rgba(7, 13, 9, 0.55)
+      ),
+      linear-gradient(
+        0deg,
+        rgba(7, 13, 9, 0.66),
+        transparent 65%
+      );
+  }
+
+  .gold-hero-content {
+    padding: 90px 7% 85px;
+  }
+
+  .gold-hero h1 {
+    font-size: clamp(57px, 12vw, 82px);
+    letter-spacing: -2px;
+  }
+
+  .gold-hero-description {
+    max-width: 480px;
+    font-size: 12px;
+  }
+
+  .gold-hero-actions {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 22px;
+    margin-top: 30px;
+  }
+
+  .gold-hero-bottom {
+    flex-wrap: wrap;
+    margin-top: 75px;
+    font-size: 7px;
+  }
+
+  .gold-hero-side {
+    right: 14px;
+    font-size: 7px;
+  }
+
+  .gold-section-label {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 9px;
+    font-size: 7px;
+  }
+
+  .gold-intro {
+    padding: 35px 7% 75px;
+  }
+
+  .gold-intro-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    margin-top: 55px;
+  }
+
+  .gold-intro-heading h2 {
+    font-size: 55px;
+  }
+
+  .gold-intro-lead {
+    font-size: 24px;
+  }
+
+  .gold-categories {
+    padding: 75px 7%;
+  }
+
+  .gold-categories-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 23px;
+    margin-bottom: 35px;
+  }
+
+  .gold-categories-heading h2 {
+    font-size: 55px;
+  }
+
+  .gold-categories-heading > p {
+    max-width: 520px;
+  }
+
+  .gold-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .gold-card-image {
+    height: 310px;
+  }
+
+  .gold-card-info {
+    min-height: 205px;
+    padding: 23px;
+  }
+
+  .gold-card-info h3 {
+    font-size: 31px;
+  }
+
+  .gold-category-note {
+    margin-top: 27px;
+  }
+
+  .gold-buyer {
+    grid-template-columns: 1fr;
+  }
+
+  .gold-buyer-visual {
+    min-height: 430px;
+  }
+
+  .gold-buyer-content {
+    max-width: none;
+    padding: 75px 7%;
+  }
+
+  .gold-buyer-content h2 {
+    font-size: 55px;
+  }
+
+  .gold-process {
+    padding: 75px 7% 55px;
+  }
+
+  .gold-process-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 22px;
+    margin-bottom: 40px;
+  }
+
+  .gold-process-heading h2 {
+    font-size: 55px;
+  }
+
+  .gold-process-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .gold-process-card {
+    min-height: 255px;
+    padding: 23px 18px 30px;
+    border-bottom: 1px solid rgba(244, 240, 231, 0.13);
+  }
+
+  .gold-process-card:nth-child(odd) {
+    border-left: 1px solid rgba(244, 240, 231, 0.13);
+  }
+
+  .gold-process-card:nth-child(even) {
+    border-right: 1px solid rgba(244, 240, 231, 0.13);
+  }
+
+  .gold-process-card h3 {
+    margin-top: 35px;
+    font-size: 27px;
+  }
+
+  .gold-process-card p {
+    font-size: 9px;
+  }
+
+  .gold-process-footer {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 17px;
+  }
+
+  .gold-standards {
+    grid-template-columns: 1fr;
+  }
+
+  .gold-standards-content {
+    max-width: none;
+    padding: 75px 7%;
+  }
+
+  .gold-standards-content h2 {
+    font-size: 53px;
+  }
+
+  .gold-standards-visual {
+    min-height: 480px;
+  }
+
+  .gold-gemstones {
+    grid-template-columns: 1fr;
+  }
+
+  .gold-gemstones-image {
+    min-height: 390px;
+  }
+
+  .gold-gemstones-content {
+    max-width: none;
+    padding: 70px 7%;
+  }
+
+  .gold-gemstones-content h2 {
+    font-size: 51px;
+  }
+
+  .gold-cta {
+    padding: 75px 7%;
+  }
+
+  .gold-cta-inner {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 55px;
+  }
+
+  .gold-cta h2 {
+    font-size: 58px;
+  }
+
+  .gold-cta-mark {
+    width: 175px;
+    height: 175px;
+  }
+
+  .gold-cta-mark svg {
+    width: 57px;
+    height: 57px;
+  }
+
+  .gold-page-disclaimer {
+    padding: 23px 7%;
+  }
+}
+
+/* =========================================================
+   RESPONSIVE — SMALL MOBILE
+========================================================= */
+
+@media (max-width: 430px) {
+  .gold-hero {
+    min-height: 650px;
+  }
+
+  .gold-hero-content {
+    padding-top: 75px;
+  }
+
+  .gold-hero-eyebrow {
+    gap: 8px;
+    font-size: 7px;
+    letter-spacing: 1.6px;
+  }
+
+  .gold-hero h1 {
+    font-size: 57px;
+  }
+
+  .gold-hero-description {
+    font-size: 11px;
+    line-height: 1.9;
+  }
+
+  .gold-button {
+    width: 100%;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 0 17px;
+    font-size: 10px;
+  }
+
+  .gold-hero-actions {
+    width: 100%;
+  }
+
+  .gold-hero-bottom {
+    gap: 8px;
+    letter-spacing: 1.2px;
+  }
+
+  .gold-intro-heading h2,
+  .gold-categories-heading h2,
+  .gold-buyer-content h2,
+  .gold-process-heading h2,
+  .gold-standards-content h2,
+  .gold-gemstones-content h2 {
+    font-size: 47px;
+  }
+
+  .gold-card-image {
+    height: 260px;
+  }
+
+  .gold-card-info {
+    padding: 21px;
+  }
+
+  .gold-card-info h3 {
+    font-size: 29px;
+  }
+
+  .gold-buyer-visual {
+    min-height: 350px;
+  }
+
+  .gold-buyer-visual-caption {
+    right: 23px;
+    bottom: 28px;
+    left: 23px;
+  }
+
+  .gold-buyer-visual-caption strong {
+    font-size: 40px;
+  }
+
+  .gold-requirement {
+    grid-template-columns: 29px 1fr;
+    gap: 10px;
+  }
+
+  .gold-process-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gold-process-card {
+    min-height: 220px;
+    border-right: 1px solid rgba(244, 240, 231, 0.13);
+    border-left: 1px solid rgba(244, 240, 231, 0.13);
+  }
+
+  .gold-process-card h3 {
+    margin-top: 27px;
+  }
+
+  .gold-standards-visual {
+    min-height: 370px;
+  }
+
+  .gold-standards-visual-label strong {
+    font-size: 53px;
+  }
+
+  .gold-gemstones-image {
+    min-height: 300px;
+  }
+
+  .gold-gemstone-tags span {
+    font-size: 8px;
+  }
+
+  .gold-cta h2 {
+    font-size: 48px;
+  }
+
+  .gold-cta-mark {
+    width: 155px;
+    height: 155px;
+  }
+
+  .gold-page-disclaimer {
+    gap: 10px;
+  }
+
+  .gold-page-disclaimer p {
+    font-size: 8px;
+  }
+}
+
+/* =========================================================
+   ACCESSIBILITY
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .tl-gold-page *,
+  .tl-gold-page *::before,
+  .tl-gold-page *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

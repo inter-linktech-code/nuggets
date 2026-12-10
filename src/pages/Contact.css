@@ -1,0 +1,847 @@
+
+/* =========================================================
+   TERRALINK SOURCING & TRADE LTD
+   CONTACT PAGE — PREMIUM INTERNATIONAL EDITORIAL DESIGN
+========================================================= */
+
+.tl-contact-page {
+  --contact-dark: #101512;
+  --contact-deep: #0b100d;
+  --contact-green: #183d30;
+  --contact-gold: #b99a54;
+  --contact-gold-light: #d8bd7c;
+  --contact-cream: #f4f0e7;
+  --contact-muted: #777d75;
+
+  width: 100%;
+  overflow: hidden;
+  background: var(--contact-cream);
+  color: var(--contact-dark);
+  font-family: "Manrope", sans-serif;
+}
+
+.tl-contact-page * {
+  box-sizing: border-box;
+}
+
+.tl-contact-page a {
+  text-decoration: none;
+}
+
+.tl-contact-page img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.contact-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--contact-gold-light);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+}
+
+.contact-eyebrow i {
+  width: 24px;
+  height: 1px;
+  background: var(--contact-gold);
+}
+
+.contact-eyebrow.dark {
+  color: #927642;
+}
+
+.contact-section-label {
+  display: block;
+  color: #927642;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.contact-hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 650px;
+  height: min(790px, 88vh);
+  padding: 120px 9%;
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--contact-deep);
+  color: white;
+}
+
+.contact-hero-image,
+.contact-hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+
+.contact-hero-image {
+  opacity: 0.73;
+  object-position: center 48%;
+}
+
+.contact-hero-overlay {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(7, 13, 10, 0.96) 0%,
+      rgba(7, 13, 10, 0.82) 42%,
+      rgba(7, 13, 10, 0.32) 100%
+    ),
+    linear-gradient(
+      0deg,
+      rgba(7, 13, 10, 0.65),
+      transparent 60%
+    );
+}
+
+.contact-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 760px;
+}
+
+.contact-hero-content h1 {
+  margin: 31px 0 25px;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(60px, 7.5vw, 105px);
+  font-weight: 500;
+  line-height: 0.93;
+  letter-spacing: -3px;
+}
+
+.contact-hero-content h1 em {
+  color: var(--contact-gold-light);
+  font-weight: 400;
+}
+
+.contact-hero-content > p {
+  max-width: 530px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.74);
+  font-size: 13px;
+  line-height: 2;
+}
+
+.contact-hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 28px;
+  margin-top: 38px;
+}
+
+.contact-primary-button {
+  min-height: 53px;
+  padding: 0 23px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  background: var(--contact-gold);
+  color: #111510;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+  transition: 0.3s ease;
+}
+
+.contact-primary-button:hover {
+  background: var(--contact-gold-light);
+  transform: translateY(-3px);
+}
+
+.contact-hero-email {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: white;
+  font-size: 11px;
+  transition: color 0.3s ease;
+}
+
+.contact-hero-email:hover {
+  color: var(--contact-gold-light);
+}
+
+.contact-hero-caption {
+  position: absolute;
+  right: 9%;
+  bottom: 43px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.contact-caption-line {
+  width: 36px;
+  height: 1px;
+  background: var(--contact-gold);
+}
+
+.contact-hero-index {
+  position: absolute;
+  left: 9%;
+  bottom: 43px;
+  color: rgba(255, 255, 255, 0.43);
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+/* =========================================================
+   MAIN CONTACT LAYOUT
+========================================================= */
+
+.contact-main {
+  display: grid;
+  grid-template-columns: 0.78fr 1.22fr;
+  gap: 8%;
+  align-items: start;
+  padding: 110px 9% 120px;
+  background: var(--contact-cream);
+}
+
+/* =========================================================
+   LEFT INFORMATION
+========================================================= */
+
+.contact-information {
+  padding-top: 13px;
+}
+
+.contact-information h2 {
+  margin: 20px 0 23px;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(55px, 5.5vw, 75px);
+  font-weight: 500;
+  line-height: 0.95;
+  letter-spacing: -1.5px;
+}
+
+.contact-information h2 em {
+  color: #9d8149;
+  font-weight: 400;
+}
+
+.contact-information-intro {
+  max-width: 410px;
+  margin: 0 0 43px;
+  color: #70766e;
+  font-size: 12px;
+  line-height: 2.1;
+}
+
+.contact-detail {
+  display: flex;
+  align-items: flex-start;
+  gap: 17px;
+  padding: 25px 0;
+  border-top: 1px solid rgba(16, 21, 18, 0.15);
+}
+
+.contact-detail-icon {
+  flex-shrink: 0;
+  width: 39px;
+  height: 39px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(185, 154, 84, 0.48);
+  border-radius: 50%;
+  color: #9d8149;
+}
+
+.contact-detail > div:last-child {
+  padding-top: 2px;
+}
+
+.contact-detail > div:last-child > span {
+  display: block;
+  margin-bottom: 9px;
+  color: #927642;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.contact-detail a {
+  color: var(--contact-dark);
+  font-size: 12px;
+  font-weight: 800;
+  transition: color 0.3s ease;
+}
+
+.contact-detail a:hover {
+  color: #9d8149;
+}
+
+.contact-detail h3 {
+  margin: 0 0 7px;
+  color: var(--contact-dark);
+  font-family: "Cormorant Garamond", serif;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.contact-detail p {
+  margin: 0;
+  color: #747970;
+  font-size: 10px;
+  line-height: 1.9;
+}
+
+/* =========================================================
+   DIVISION LINKS
+========================================================= */
+
+.contact-divisions {
+  margin-top: 22px;
+  padding-top: 25px;
+  border-top: 1px solid rgba(16, 21, 18, 0.15);
+}
+
+.contact-divisions > .contact-section-label {
+  margin-bottom: 20px;
+}
+
+.contact-division-link {
+  display: grid;
+  grid-template-columns: 58px 1fr 20px;
+  align-items: center;
+  gap: 15px;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(16, 21, 18, 0.12);
+  color: var(--contact-dark);
+}
+
+.contact-division-link img {
+  width: 58px;
+  height: 58px;
+  object-fit: cover;
+}
+
+.contact-division-link > div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.contact-division-link > div span {
+  color: #9a814d;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1.7px;
+}
+
+.contact-division-link strong {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.contact-division-link > svg {
+  color: #9d8149;
+  transition: transform 0.3s ease;
+}
+
+.contact-division-link:hover > svg {
+  transform: translate(3px, -3px);
+}
+
+/* =========================================================
+   FORM PANEL
+========================================================= */
+
+.contact-form-panel {
+  padding: 47px 45px 40px;
+  background: #fbf9f4;
+  border: 1px solid rgba(16, 21, 18, 0.08);
+  box-shadow: 0 15px 55px rgba(16, 21, 18, 0.045);
+}
+
+.contact-form-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  padding-bottom: 26px;
+  border-bottom: 1px solid rgba(16, 21, 18, 0.13);
+}
+
+.contact-form-heading h3 {
+  margin: 16px 0 0;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(34px, 3.5vw, 46px);
+  font-weight: 500;
+  line-height: 1;
+}
+
+.contact-form-heading h3 em {
+  color: #9d8149;
+  font-weight: 400;
+}
+
+.contact-form-number {
+  color: rgba(185, 154, 84, 0.2);
+  font-family: "Cormorant Garamond", serif;
+  font-size: 70px;
+  line-height: 0.8;
+}
+
+.contact-form-intro {
+  margin: 24px 0 29px;
+  color: #767b72;
+  font-size: 11px;
+  line-height: 1.9;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.contact-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 19px;
+}
+
+.contact-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: #51574f;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.contact-form label > span {
+  display: inline;
+  color: #a6813e;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  width: 100%;
+  border: 1px solid rgba(16, 21, 18, 0.15);
+  border-radius: 0;
+  outline: none;
+  background: #fffefa;
+  color: var(--contact-dark);
+  font-family: "Manrope", sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0;
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.contact-form input,
+.contact-form select {
+  height: 51px;
+  padding: 0 15px;
+}
+
+.contact-form textarea {
+  min-height: 155px;
+  padding: 15px;
+  resize: vertical;
+  line-height: 1.8;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: #a0a39b;
+  font-weight: 400;
+}
+
+.contact-form select {
+  cursor: pointer;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+  border-color: var(--contact-gold);
+  box-shadow: 0 0 0 3px rgba(185, 154, 84, 0.1);
+}
+
+/* =========================================================
+   FORM SECURITY AND SUBMIT
+========================================================= */
+
+.contact-form-security {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 15px;
+  background: rgba(185, 154, 84, 0.09);
+}
+
+.contact-form-security svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: #9a814d;
+}
+
+.contact-form-security p {
+  margin: 0;
+  color: #76776e;
+  font-size: 9px;
+  line-height: 1.8;
+}
+
+.contact-submit {
+  min-height: 56px;
+  width: 100%;
+  padding: 0 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: none;
+  background: var(--contact-dark);
+  color: white;
+  font-family: "Manrope", sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.contact-submit svg {
+  color: var(--contact-gold-light);
+  transition: transform 0.3s ease;
+}
+
+.contact-submit:hover {
+  background: var(--contact-green);
+}
+
+.contact-submit:hover svg {
+  transform: translate(3px, -2px);
+}
+
+.contact-form-disclaimer {
+  margin: -8px 0 0;
+  color: #92958d;
+  font-size: 9px;
+  line-height: 1.8;
+  text-align: center;
+}
+
+/* =========================================================
+   BOTTOM CTA
+========================================================= */
+
+.contact-bottom {
+  position: relative;
+  overflow: hidden;
+  padding: 105px 9%;
+  background: var(--contact-deep);
+  color: white;
+  isolation: isolate;
+}
+
+.contact-bottom::before {
+  content: "";
+  position: absolute;
+  top: -300px;
+  right: -120px;
+  z-index: -1;
+  width: 700px;
+  height: 700px;
+  border: 1px solid rgba(185, 154, 84, 0.13);
+  border-radius: 50%;
+}
+
+.contact-bottom::after {
+  content: "";
+  position: absolute;
+  top: -220px;
+  right: -40px;
+  z-index: -1;
+  width: 540px;
+  height: 540px;
+  border: 1px solid rgba(185, 154, 84, 0.1);
+  border-radius: 50%;
+}
+
+.contact-bottom-content {
+  position: relative;
+  z-index: 2;
+  max-width: 650px;
+}
+
+.contact-bottom h2 {
+  margin: 22px 0;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(57px, 6.5vw, 88px);
+  font-weight: 500;
+  line-height: 0.94;
+}
+
+.contact-bottom h2 em {
+  color: var(--contact-gold-light);
+  font-weight: 400;
+}
+
+.contact-bottom-content > p {
+  color: rgba(255, 255, 255, 0.58);
+  font-size: 11px;
+  line-height: 1.9;
+}
+
+.contact-bottom-actions {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.contact-bottom-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 13px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--contact-gold);
+  color: white;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.contact-bottom-link svg {
+  color: var(--contact-gold-light);
+}
+
+.contact-bottom-home {
+  color: rgba(255, 255, 255, 0.62);
+  font-size: 10px;
+  transition: color 0.3s ease;
+}
+
+.contact-bottom-home:hover {
+  color: var(--contact-gold-light);
+}
+
+.contact-bottom-decoration {
+  position: absolute;
+  right: 11%;
+  bottom: -130px;
+  color: rgba(185, 154, 84, 0.07);
+  font-family: "Cormorant Garamond", serif;
+  font-size: 480px;
+  line-height: 1;
+  pointer-events: none;
+}
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1050px) {
+  .contact-hero {
+    padding-right: 7%;
+    padding-left: 7%;
+  }
+
+  .contact-main {
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 5%;
+    padding-right: 7%;
+    padding-left: 7%;
+  }
+
+  .contact-form-panel {
+    padding: 35px 27px;
+  }
+
+  .contact-bottom {
+    padding-right: 7%;
+    padding-left: 7%;
+  }
+}
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 760px) {
+  .contact-hero {
+    min-height: 620px;
+    height: auto;
+    padding: 130px 7% 110px;
+  }
+
+  .contact-hero-image {
+    object-position: 60% center;
+  }
+
+  .contact-hero-overlay {
+    background:
+      linear-gradient(
+        90deg,
+        rgba(7, 13, 10, 0.94),
+        rgba(7, 13, 10, 0.59)
+      ),
+      linear-gradient(
+        0deg,
+        rgba(7, 13, 10, 0.6),
+        transparent
+      );
+  }
+
+  .contact-hero-content h1 {
+    margin-top: 27px;
+    font-size: clamp(50px, 11.5vw, 73px);
+    letter-spacing: -1.5px;
+  }
+
+  .contact-hero-content > p {
+    font-size: 12px;
+    line-height: 1.9;
+  }
+
+  .contact-hero-actions {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 29px;
+  }
+
+  .contact-hero-caption {
+    right: 7%;
+    bottom: 27px;
+  }
+
+  .contact-hero-index {
+    left: 7%;
+    bottom: 27px;
+    font-size: 8px;
+  }
+
+  .contact-main {
+    grid-template-columns: 1fr;
+    gap: 55px;
+    padding: 75px 7%;
+  }
+
+  .contact-information h2 {
+    font-size: 63px;
+  }
+
+  .contact-information-intro {
+    margin-bottom: 30px;
+  }
+
+  .contact-form-panel {
+    padding: 30px 23px;
+  }
+
+  .contact-form-heading h3 {
+    font-size: 38px;
+  }
+
+  .contact-form-number {
+    font-size: 55px;
+  }
+
+  .contact-form-row {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .contact-form {
+    gap: 21px;
+  }
+
+  .contact-bottom {
+    padding: 80px 7%;
+  }
+
+  .contact-bottom h2 {
+    font-size: clamp(55px, 11vw, 73px);
+  }
+
+  .contact-bottom-decoration {
+    right: -10%;
+    bottom: -65px;
+    font-size: 300px;
+  }
+}
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 400px) {
+  .contact-hero-content h1 {
+    font-size: 47px;
+  }
+
+  .contact-eyebrow {
+    font-size: 8px;
+    letter-spacing: 1.8px;
+  }
+
+  .contact-form-panel {
+    padding: 25px 17px;
+  }
+
+  .contact-form-heading h3 {
+    font-size: 34px;
+  }
+
+  .contact-information h2 {
+    font-size: 55px;
+  }
+
+  .contact-division-link {
+    grid-template-columns: 48px 1fr 17px;
+    gap: 11px;
+  }
+
+  .contact-division-link img {
+    width: 48px;
+    height: 48px;
+  }
+
+  .contact-division-link strong {
+    font-size: 18px;
+  }
+}
+
+/* =========================================================
+   ACCESSIBILITY
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .tl-contact-page *,
+  .tl-contact-page *::before,
+  .tl-contact-page *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

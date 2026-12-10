@@ -1,0 +1,48 @@
+
+.tl-scroll-top {
+  position: fixed;
+  right: 28px;
+  bottom: 28px;
+  z-index: 999;
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(185, 154, 84, 0.6);
+  border-radius: 50%;
+  background: #102f25;
+  color: #d8bd7c;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(15px);
+  transition:
+    opacity 0.3s ease,
+    visibility 0.3s ease,
+    transform 0.3s ease,
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+.tl-scroll-top.is-visible {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+.tl-scroll-top:hover {
+  background: #b99a54;
+  color: #101512;
+  transform: translateY(-4px);
+}
+
+@media (max-width: 600px) {
+  .tl-scroll-top {
+    right: 17px;
+    bottom: 18px;
+    width: 42px;
+    height: 42px;
+  }
+}

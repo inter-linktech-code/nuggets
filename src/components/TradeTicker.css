@@ -1,0 +1,79 @@
+
+.trade-ticker {
+  --ticker-gold: #b99a54;
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  background: #101b17;
+  border-top: 1px solid rgba(185, 154, 84, 0.22);
+  border-bottom: 1px solid rgba(185, 154, 84, 0.22);
+  padding: 21px 0;
+}
+
+.trade-ticker-track {
+  display: flex;
+  width: max-content;
+  animation: terralink-ticker-scroll 65s linear infinite;
+  will-change: transform;
+}
+
+.trade-ticker-group {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.trade-ticker-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 34px;
+  padding-right: 34px;
+  white-space: nowrap;
+  color: #f2eee5;
+  font-family: "Manrope", sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2.3px;
+}
+
+.trade-ticker-separator {
+  color: var(--ticker-gold);
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.trade-ticker:hover .trade-ticker-track {
+  animation-play-state: paused;
+}
+
+@keyframes terralink-ticker-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 768px) {
+  .trade-ticker {
+    padding: 17px 0;
+  }
+
+  .trade-ticker-track {
+    animation-duration: 48s;
+  }
+
+  .trade-ticker-item {
+    gap: 22px;
+    padding-right: 22px;
+    font-size: 9px;
+    letter-spacing: 1.7px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .trade-ticker-track {
+    animation: none;
+  }
+}
